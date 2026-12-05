@@ -51,19 +51,6 @@ cp .env.example .env
 npm install
 npm run dev
 ```
-Configure `backend/.env`:
-```env
-PORT=5000
-NODE_ENV=development
-MONGO_URI=mongodb://127.0.0.1:27017/pulseworks_ai
-JWT_SECRET=replace_with_a_long_random_secret
-CLIENT_URL=http://localhost:5174
-GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=gemini-2.5-flash
-CLOUDINARY_CLOUD_NAME=
-CLOUDINARY_API_KEY=
-CLOUDINARY_API_SECRET=
-```
 
 ### 3. Frontend Setup
 ```bash
