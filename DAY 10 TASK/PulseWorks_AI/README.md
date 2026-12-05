@@ -42,12 +42,11 @@ PulseWorks_AI/
 
 ### 1. Prerequisites
 - Node.js 20+
-- MongoDB running locally (`mongodb://127.0.0.1:27017`) or MongoDB Atlas URI
+- MongoDB running locally or MongoDB Atlas URI
 
 ### 2. Backend Setup
 ```bash
 cd backend
-cp .env.example .env
 npm install
 npm run dev
 ```
@@ -59,7 +58,6 @@ cp .env.example .env
 npm install
 npm run dev
 ```
-Open `http://localhost:5174` in your browser.
 
 ### 4. Admin Role Promotion
 All newly registered accounts default to `member` for security. To promote a user to `admin` for testing the Admin User Management page:
